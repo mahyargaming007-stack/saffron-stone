@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron & Stone | Fine Dining</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">SAFFRON <span>&</span> STONE</a>
+<button class="menu-toggle" aria-label="Open menu">
+    ☰ Menu
+</button>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">Book a Table</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">AN EXTRAORDINARY DINING EXPERIENCE</p>
+            <h1>Where Flavor Meets <span>Elegance</span></h1>
+
+            <p class="hero-description">
+                Discover exceptional flavors, carefully crafted dishes,
+                and unforgettable moments.
+            </p>
+
+            <a href="#menu" class="primary-button">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>More Than Just a Meal</h2>
+
+        <p>
+            At Saffron & Stone, we believe that great food
+            brings people together. Every dish tells a story
+            of passion, creativity, and quality.
+        </p>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+        <p class="eyebrow">DISCOVER OUR MENU</p>
+        <h2>Signature Dishes</h2>
+
+        <div class="menu-grid">
+
+            <article class="menu-card">
+                <img src="./images/risotto.jpg" alt="Golden Risotto">
+                <h3>Golden Risotto</h3>
+                <p>Rich and creamy risotto with seasonal ingredients.</p>
+                <span>$24</span>
+            </article>
+
+            <article class="menu-card">
+                <img src="./images/salmon.jpg" alt="Grilled Salmon">
+                <h3>Grilled Salmon</h3>
+                <p>Fresh salmon with herbs and a delicate citrus sauce.</p>
+                <span>$29</span>
+            </article>
+
+            <article class="menu-card">
+                <img src="./images/tiramisu.jpg" alt="Classic Tiramisu">
+                <h3>Classic Tiramisu</h3>
+                <p>A traditional Italian dessert with rich coffee flavor.</p>
+                <span>$12</span>
+            </article>
+
+        </div>
+    </section>
+
+<section class="testimonials">
+    <p class="eyebrow">CUSTOMER EXPERIENCES</p>
+    <h2>What Our Guests Say</h2>
+
+    <div class="testimonial-grid">
+        <article class="testimonial-card">
+            <p>"An unforgettable dining experience. Every detail was perfect."</p>
+            <h3>— Emily R.</h3>
+        </article>
+
+        <article class="testimonial-card">
+            <p>"Beautiful atmosphere, incredible food, and wonderful service."</p>
+            <h3>— Daniel M.</h3>
+        </article>
+
+        <article class="testimonial-card">
+            <p>"One of the most elegant restaurants I've ever visited."</p>
+            <h3>— Sophia L.</h3>
+        </article>
+    </div>
+</section>
+
+    <!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <p class="eyebrow">RESERVE YOUR EXPERIENCE</p>
+    <h2>Book Your Table</h2>
+    <p class="contact-description">
+        Join us for an unforgettable dining experience.
+    </p>
+
+    <form class="booking-form" id="bookingForm">
+        <div class="form-group">
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName"
+                   placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guestEmail">Email Address</label>
+            <input type="email" id="guestEmail"
+                   placeholder="Your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="bookingDate">Date</label>
+            <input type="date" id="bookingDate" required>
+        </div>
+
+        <div class="form-group">
+            <label for="bookingTime">Time</label>
+            <select id="bookingTime" required>
+                <option value="">Select a time</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="guestCount">Number of Guests</label>
+            <select id="guestCount" required>
+                <option value="">Select guests</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+            </select>
+        </div>
+
+        <button type="submit" class="primary-button">
+            Request a Reservation
+        </button>
+
+        <p id="bookingMessage"></p>
+    </form>
+</section>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="#home" class="logo">SAFFRON <span>&</span> STONE</a>
+            <p>
+                An extraordinary dining experience,
+                where passion, flavor, and elegance come together.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#contact">Reservations</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>123 Grand Avenue</p>
+            <p>New York, NY</p>
+            <p>hello@saffronstone.com</p>
+            <p>+1 (212) 555-0184</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Saffron & Stone. Concept Portfolio Project.</p>
+        <p>Crafted with passion & elegance.</p>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
